@@ -41,7 +41,8 @@ configuration has been selected or validated.
 | Power supply, protection, enclosure | Must be selected for the chosen actuator and installation. |
 | Home Assistant connectivity | Recommended MQTT gateway; network topology undecided. |
 
-Review [hardware assumptions and safety](docs/hardware.md) before selecting parts.
+Review [hardware assumptions and safety](docs/hardware.md) before selecting parts. GPIO
+constraints and provisional assignments are in [pin allocation](docs/pin-allocation.md).
 
 ## Software requirements
 
@@ -88,8 +89,9 @@ positions; no driver or position measurement is assumed. See
 1. Foundation — project setup and CI (starter implementation complete; actual board build remains).
 2. Communication — pairing, protocol, acknowledgements, and status.
 3. Motor control — hardware selection, limits, calibration, stop, and faults.
-4. Home Assistant — gateway, entities, commands, and state reporting.
-5. Automation — modes, schedules, and optional sensors.
+4. Custom PCB — schematic, layout, and bring-up from the validated prototype.
+5. Home Assistant — gateway, entities, commands, and state reporting.
+6. Automation — modes, schedules, and optional sensors.
 
 Details and acceptance work are tracked in the [development roadmap](docs/development-roadmap.md).
 
